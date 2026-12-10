@@ -26,6 +26,6 @@
   },
   "devDependencies": {
     "@opencode/cli": "^2.4.5",
-    "@opencode/plugin": "^2.4.5"
+    "@opencode/plugin": "^2.5.1"
   }
 }
